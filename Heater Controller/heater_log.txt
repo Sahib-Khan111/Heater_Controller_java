@@ -1,0 +1,43 @@
+Appliance turned ON
+Target temperature set to: 30
+Heating... Current temp: 21
+Heating... Current temp: 22
+Heating... Current temp: 23
+Heating... Current temp: 24
+Heating... Current temp: 25
+Heating... Current temp: 26
+Heating... Current temp: 27
+Heating... Current temp: 28
+Appliance turned OFF
+Heating... Current temp: 29
+Target temperature reached or heater turned off.
+Appliance turned ON
+Target temperature set to: 30
+Heating... Current temp: 21
+Heating... Current temp: 22
+Heating... Current temp: 23
+Heating... Current temp: 24
+Heating... Current temp: 25
+Heating... Current temp: 26
+Heating... Current temp: 27
+Heating... Current temp: 28
+Heating... Current temp: 29
+Heating... Current temp: 30
+[Heater] Target temperature reached.
+Target temperature reached or heater turned off.
+Appliance turned OFF
+[2025-05-01 16:04:47] Target temperature set to: 30
+[2025-05-01 16:04:52] Appliance turned ON
+[2025-05-01 16:04:54] Heating... Current temp: 21
+[2025-05-01 16:04:54] Heating... Current temp: 22
+[2025-05-01 16:04:55] Heating... Current temp: 23
+[2025-05-01 16:04:55] Heating... Current temp: 24
+[2025-05-01 16:04:56] Heating... Current temp: 25
+[2025-05-01 16:04:56] Heating... Current temp: 26
+[2025-05-01 16:04:57] Heating... Current temp: 27
+[2025-05-01 16:04:57] Heating... Current temp: 28
+[2025-05-01 16:04:58] Heating... Current temp: 29
+[2025-05-01 16:04:58] Heating... Current temp: 30
+[2025-05-01 16:04:58] Target temperature reached or heater turned off.
+[2025-05-01 16:05:01] Target temperature reached or heater turned off.
+[2025-05-01 16:05:25] Appliance turned OFF
